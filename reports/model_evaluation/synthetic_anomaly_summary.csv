@@ -1,0 +1,7 @@
+scenario,windows_tested,flagged_windows,detection_rate_percent,mean_anomaly_score
+baseline,100,1,1.0,0.5552068759718372
+vibration_shift,100,4,4.0,0.5570575688224484
+vibration_spike,100,10,10.0,0.5605577369537624
+vibration_ramp,100,14,14.000000000000002,0.5727956274005431
+bearing_shift,100,1,1.0,0.5615392884247499
+combined_change,100,4,4.0,0.5630376094105314

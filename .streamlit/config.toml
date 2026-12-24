@@ -1,0 +1,53 @@
+
+[theme]
+
+base = "light"
+
+primaryColor = "#2563EB"
+
+backgroundColor = "#F5F7FB"
+
+secondaryBackgroundColor = "#FFFFFF"
+
+textColor = "#172033"
+
+font = "sans-serif"
+
+baseFontSize = 18
+
+baseFontWeight = 400
+
+headingFont = "sans-serif"
+
+headingFontSizes = [
+    "2.4rem",
+    "2.0rem",
+    "1.65rem",
+    "1.4rem",
+    "1.2rem",
+    "1.05rem"
+]
+
+borderColor = "#E2E8F0"
+
+baseRadius = "0.65rem"
+
+buttonRadius = "0.55rem"
+
+showWidgetBorder = true
+
+
+[theme.sidebar]
+
+backgroundColor = "#EDF2F8"
+
+secondaryBackgroundColor = "#FFFFFF"
+
+textColor = "#172033"
+
+primaryColor = "#2563EB"
+
+
+[browser]
+
+gatherUsageStats = false
