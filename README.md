@@ -118,7 +118,7 @@ Because the dataset does not include verified failure labels, evaluation focused
 ### 1. Clone & Install Dependencies
 
 ```bash
-git clone https://github.com/NanaIsTalentless/elevator-predictive-maintenance-system.git
+git clone https://github.com/samratghosh-msit/elevator-predictive-maintenance-system.git
 cd elevator-predictive-maintenance-system
 
 python -m venv .venv
