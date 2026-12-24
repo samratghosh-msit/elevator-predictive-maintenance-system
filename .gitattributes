@@ -1,2 +1,2 @@
-reports/**/*.html linguist-generated=true
-*.csv linguist-generated=true
+reports/**/*.html linguist-generated=true linguist-detectable=false
+*.csv linguist-generated=true linguist-detectable=false
